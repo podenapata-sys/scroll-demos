@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FutureStack Solutions · Scroll story demos</title>
+<meta name="claude:search" content="A showcase of four cinematic scroll-story website concepts by an agency: a smash-burger restaurant, a coffee roastery, a freight group and an energy-grid software platform. Each card opens a full demo page where scrolling plays a coded animation. Dark gallery page with large serif titles and screenshot cards, like an agency portfolio.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0c0b0a;--ink:#f4efe6;--mute:rgba(244,239,230,.62);--line:rgba(244,239,230,.12);--acc:#e7bd64}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1200px;margin:0 auto;padding:0 28px}
+header{display:flex;align-items:center;justify-content:space-between;padding:26px 0}
+.brand{font-weight:600;letter-spacing:.02em}.brand span{color:var(--acc)}
+.tag{font-size:13px;color:var(--mute)}
+.hero{padding:70px 0 54px;border-bottom:1px solid var(--line)}
+.eb{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--acc);margin-bottom:18px}
+h1{font-family:Fraunces,Georgia,serif;font-weight:400;font-size:clamp(40px,6.4vw,84px);line-height:1.02;letter-spacing:-.02em;max-width:14ch}
+.lead{margin-top:22px;max-width:58ch;font-size:18px;line-height:1.6;color:var(--mute)}
+.how{display:flex;gap:28px;flex-wrap:wrap;margin-top:30px;font-size:14px;color:var(--mute)}
+.how b{color:var(--ink);font-weight:500}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;padding:56px 0}
+.card{display:block;border:1px solid var(--line);border-radius:18px;overflow:hidden;background:#141210;transition:transform .35s cubic-bezier(.2,.7,.2,1),border-color .35s}
+.card:hover{transform:translateY(-4px);border-color:rgba(231,189,100,.45)}
+.card:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+.shot{aspect-ratio:16/10;overflow:hidden;background:#1b1815}
+.shot img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.card:hover .shot img{transform:scale(1.03)}
+.meta{padding:22px 24px 24px}
+.row{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+.n{font-size:12px;letter-spacing:.18em;color:var(--acc)}
+.niche{font-size:12px;color:var(--mute);letter-spacing:.06em;text-transform:uppercase}
+h2{font-family:Fraunces,Georgia,serif;font-weight:400;font-size:30px;margin:10px 0 8px;letter-spacing:-.01em}
+.meta p{font-size:15px;line-height:1.55;color:var(--mute)}
+.open{display:inline-flex;margin-top:16px;font-size:14px;font-weight:500;color:var(--ink);border-bottom:1px solid var(--acc);padding-bottom:2px}
+.note{border-top:1px solid var(--line);padding:34px 0 60px;display:grid;grid-template-columns:1fr 1fr;gap:28px;font-size:14px;line-height:1.6;color:var(--mute)}
+.note h3{font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--ink);font-weight:500;margin-bottom:8px}
+@media (max-width:760px){.grid,.note{grid-template-columns:1fr}.hero{padding:44px 0 36px}.lead{font-size:16px}h2{font-size:26px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header><div class="brand">FutureStack <span>Solutions</span></div><div class="tag">Scroll story demos</div></header>
+  <section class="hero">
+    <div class="eb">Cinematic scroll websites</div>
+    <h1>Websites that tell a story as you scroll.</h1>
+    <p class="lead">Four concept sites rebuilt from the original MotionSites designs. Three of them play a realistic AI film as the visitor scrolls; the fourth is a live light-fibre animation drawn in code. Scroll back up and everything plays in reverse.</p>
+    <div class="how"><span><b>Best viewed</b> on a laptop, then try it on your phone</span><span><b>Scroll slowly</b> to watch each scene</span></div>
+  </section>
+  <section class="grid">
+    <a class="card" href="burger/index.html"><div class="shot"><img src="thumbs/burger.jpg" alt="Ember and Bun demo: a burger opened into labelled layers" loading="lazy"></div>
+      <div class="meta"><div class="row"><span class="n">01</span><span class="niche">Restaurant</span></div><h2>Ember &amp; Bun</h2><p>A smash-burger kitchen. The ingredients drop into place, a sauce bottle swoops in, the burger opens into labelled layers, cheese sauce pours, and it lands on a six-burger line-up.</p><span class="open">Open demo →</span></div></a>
+    <a class="card" href="coffee/index.html"><div class="shot"><img src="thumbs/coffee.jpg" alt="Oat and Ember demo: espresso pouring into a glass cup" loading="lazy"></div>
+      <div class="meta"><div class="row"><span class="n">02</span><span class="niche">Café</span></div><h2>Oat &amp; Ember</h2><p>A coffee roastery. Espresso pours into a glass cup, the camera dives into the crema, tags fly past, and the page opens into a 3D carousel of six bags.</p><span class="open">Open demo →</span></div></a>
+    <a class="card" href="freight/index.html"><div class="shot"><img src="thumbs/freight.jpg" alt="KV demo: a container truck on a black band with service cards" loading="lazy"></div>
+      <div class="meta"><div class="row"><span class="n">03</span><span class="niche">Logistics</span></div><h2>KV Freight</h2><p>A freight group. A reach-stacker loads a container onto a truck, the camera pulls back, and the services slide past behind the truck.</p><span class="open">Open demo →</span></div></a>
+    <a class="card" href="fibres/index.html"><div class="shot"><img src="thumbs/fibres.jpg" alt="Ambrel Grid demo: glowing gold light fibres" loading="lazy"></div>
+      <div class="meta"><div class="row"><span class="n">04</span><span class="niche">Software</span></div><h2>Ambrel Grid</h2><p>An energy-grid platform. Thousands of gold light fibres fan, twist into an hourglass, loop past the camera and open into a live dashboard.</p><span class="open">Open demo →</span></div></a>
+  </section>
+  <section class="note">
+    <div><h3>About these demos</h3>All four businesses are invented concepts. The films were made with AI for these demos. Dashboard figures are sample data, not real customers or results.</div>
+    <div><h3>Your version</h3>We rebuild the story around your own product, with a film shot or generated for it, and connect the buttons to your booking, WhatsApp or ordering. Website concepts by FutureStack Solutions.</div>
+  </section>
+</div>
+</body>
+</html>

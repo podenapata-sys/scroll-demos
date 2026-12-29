@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Ambrel Grid · Next-generation energy networks</title>
+<meta name="claude:search" content="Ambrel Grid, a concept clean-energy grid platform landing page where scrolling plays one continuous story of thousands of glowing gold light fibres: a fan, a particle wall, a brush, a twisting hourglass, a looping tube and an iris, ending in a product dashboard. Warm near-black page. Scroll-driven tech website demo.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--stage:#0e0904;--hi:#f7e6c4;--gold:#e7bd64;--deep:#a56e36;--text:#f5f4f7;--muted:rgba(245,244,247,.62);--u:1px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{background:var(--stage);color:var(--text);font-family:'Geist','Inter',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+body{overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+#track{position:relative}
+#stage{position:fixed;inset:0;overflow:hidden}
+#cv{position:absolute;inset:0;width:100%;height:100%}
+.nav{position:absolute;left:0;right:0;top:0;height:calc(92*var(--u));display:flex;align-items:center;padding:0 calc(71*var(--u));z-index:5}
+.logo{display:flex;align-items:center;gap:calc(12*var(--u));font-weight:600;font-size:calc(19*var(--u));letter-spacing:-.01em}
+.logo svg{width:calc(30*var(--u));height:calc(24*var(--u))}
+.links{position:absolute;left:calc(615*var(--u));display:flex;gap:calc(40*var(--u));font-weight:600;font-size:calc(12.5*var(--u));letter-spacing:.09em;text-transform:uppercase;color:rgba(245,244,247,.78)}
+.links a:hover{color:var(--hi)}
+.gs{margin-left:auto;background:rgba(40,36,32,.82);border:1px solid rgba(231,189,100,.18);border-radius:999px;padding:calc(13*var(--u)) calc(22*var(--u));font-weight:600;font-size:calc(12*var(--u));letter-spacing:.09em}
+.blk{position:absolute;will-change:transform,opacity;z-index:1}
+.blk.a::before,.blk.b::before,.blk.c::before{content:"";position:absolute;inset:-70px -110px;background:radial-gradient(closest-side,rgba(14,9,4,.82),rgba(14,9,4,.5) 60%,rgba(14,9,4,0));z-index:-1;pointer-events:none}
+.blk.c::before{inset:-50px 18%}
+.eb{display:flex;align-items:center;gap:calc(10*var(--u));font-weight:500;font-size:calc(12*var(--u));letter-spacing:.24em;text-transform:uppercase;color:rgba(245,244,247,.8);margin-bottom:calc(22*var(--u))}
+.eb i{width:calc(14*var(--u));height:calc(14*var(--u));border-radius:50%;border:1.5px solid var(--gold);box-shadow:0 0 8px rgba(231,189,100,.6)}
+h1,h2{font-weight:400;letter-spacing:-.022em;line-height:1.1}
+h1{font-size:calc(50*var(--u))}
+.b h2{font-size:calc(38*var(--u))}
+.c h2{font-size:calc(34*var(--u))}
+.blk p.par{font-size:calc(16*var(--u));line-height:1.55;color:var(--muted);margin-top:calc(20*var(--u));max-width:calc(430*var(--u))}
+.btns{display:flex;gap:calc(12*var(--u));margin-top:calc(30*var(--u))}
+.pw{display:inline-flex;align-items:center;gap:calc(12*var(--u));background:#f5f4f7;color:#120c06;border-radius:999px;padding:calc(7*var(--u)) calc(22*var(--u)) calc(7*var(--u)) calc(7*var(--u));font-weight:600;font-size:calc(12*var(--u));letter-spacing:.09em}
+.pw b{width:calc(34*var(--u));height:calc(34*var(--u));border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle at 35% 30%,#f7e6c4,#e7bd64 55%,#a56e36);color:#120c06;font-size:calc(18*var(--u))}
+.pd{display:inline-flex;align-items:center;background:rgba(40,36,32,.82);border:1px solid rgba(255,255,255,.08);border-radius:999px;padding:0 calc(24*var(--u));font-weight:600;font-size:calc(12*var(--u));letter-spacing:.09em}
+.c{text-align:center;left:0;right:0}
+.sc{display:inline}
+/* dashboard */
+#dash{position:absolute;left:50%;width:calc(1262*var(--u));margin-left:calc(-631*var(--u));background:#151210;border:1px solid rgba(231,189,100,.12);border-radius:calc(16*var(--u));display:grid;grid-template-columns:calc(210*var(--u)) 1fr;overflow:hidden;transform-origin:50% 0;box-shadow:0 -20px 80px rgba(231,189,100,.08),0 40px 120px rgba(0,0,0,.6)}
+.side{padding:calc(26*var(--u)) calc(18*var(--u));border-right:1px solid rgba(255,255,255,.06);display:flex;flex-direction:column;gap:calc(6*var(--u))}
+.side .lg{display:flex;align-items:center;gap:8px;font-weight:600;font-size:calc(15*var(--u));margin:0 0 calc(22*var(--u)) calc(8*var(--u))}
+.side a{padding:calc(11*var(--u)) calc(14*var(--u));border-radius:calc(10*var(--u));font-size:calc(13.5*var(--u));color:rgba(245,244,247,.7)}
+.side a.on{background:linear-gradient(90deg,rgba(231,189,100,.9),rgba(165,110,54,.85));color:#140d06;font-weight:600}
+.main{padding:calc(24*var(--u));display:flex;flex-direction:column;gap:calc(16*var(--u))}
+.top{display:flex;align-items:center;justify-content:space-between}
+.top h3{font-weight:500;font-size:calc(20*var(--u))}
+.chips{display:flex;gap:8px}.chip{font-size:calc(11.5*var(--u));padding:calc(6*var(--u)) calc(12*var(--u));border-radius:999px;background:rgba(255,255,255,.05);color:rgba(245,244,247,.7)}
+.chip.g{background:rgba(231,189,100,.14);color:var(--gold)}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:calc(12*var(--u))}
+.kpi{background:#1b1714;border:1px solid rgba(255,255,255,.05);border-radius:calc(12*var(--u));padding:calc(16*var(--u))}
+.kpi span{display:block;font-size:calc(12*var(--u));color:rgba(245,244,247,.55);margin-bottom:calc(8*var(--u))}
+.kpi b{font-weight:500;font-size:calc(26*var(--u));letter-spacing:-.02em}
+.kpi small{font-size:calc(13*var(--u));color:rgba(245,244,247,.5);margin-left:4px}
+.bar{display:flex;align-items:center;justify-content:space-between;background:linear-gradient(90deg,rgba(231,189,100,.13),rgba(231,189,100,.03));border:1px solid rgba(231,189,100,.16);border-radius:calc(12*var(--u));padding:calc(14*var(--u)) calc(18*var(--u));font-size:calc(14*var(--u))}
+.bar b{font-weight:500;font-size:calc(18*var(--u));margin-left:10px}
+.bar a{color:var(--gold);font-weight:500}
+.row{display:grid;grid-template-columns:1.25fr 1fr;gap:calc(12*var(--u))}
+.cardx{background:#1b1714;border:1px solid rgba(255,255,255,.05);border-radius:calc(12*var(--u));padding:calc(16*var(--u))}
+.cardx h4{font-weight:500;font-size:calc(14*var(--u));margin-bottom:calc(12*var(--u));display:flex;justify-content:space-between}
+.cardx h4 em{font-style:normal;font-size:calc(11*var(--u));color:rgba(245,244,247,.45)}
+.bars{display:flex;align-items:flex-end;gap:calc(16*var(--u));height:calc(120*var(--u));padding-bottom:calc(20*var(--u));position:relative}
+.bars i{flex:1;border-radius:calc(6*var(--u)) calc(6*var(--u)) 0 0;background:linear-gradient(180deg,#f7e6c4,#e7bd64 30%,#a56e36);box-shadow:inset -6px 0 0 rgba(0,0,0,.18);position:relative}
+.bars i::after{content:attr(data-l);position:absolute;bottom:calc(-20*var(--u));left:0;right:0;text-align:center;font-style:normal;font-size:calc(10.5*var(--u));color:rgba(245,244,247,.45)}
+.news p{font-size:calc(13*var(--u));line-height:1.45;color:rgba(245,244,247,.78);padding:calc(10*var(--u)) 0;border-top:1px solid rgba(255,255,255,.05)}
+.news p small{display:block;color:rgba(245,244,247,.42);font-size:calc(11*var(--u))}
+.tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:calc(12*var(--u))}
+.tile{background:#1b1714;border:1px solid rgba(255,255,255,.05);border-radius:calc(12*var(--u));padding:calc(14*var(--u));display:flex;gap:calc(12*var(--u));align-items:center}
+.tile i{width:calc(34*var(--u));height:calc(34*var(--u));border-radius:50%;border:1.5px solid var(--gold);display:grid;place-items:center;flex:none}
+.tile span{font-size:calc(12*var(--u));color:rgba(245,244,247,.55)}.tile b{display:block;font-weight:500;font-size:calc(16*var(--u))}
+.sample{position:absolute;right:calc(18*var(--u));bottom:calc(10*var(--u));font-size:calc(10*var(--u));letter-spacing:.12em;text-transform:uppercase;color:rgba(245,244,247,.35)}
+.hide{visibility:hidden}
+@media (max-width:820px),(max-aspect-ratio:1/1){
+  .links{display:none}.nav{padding:0 22px;height:72px}
+  .logo{font-size:17px}.gs{font-size:11px;padding:10px 16px}
+  .blk.a,.blk.b{left:22px!important;right:22px;top:auto!important;bottom:11vh}
+  .blk.c{bottom:11vh;top:auto!important;padding:0 22px}
+  h1{font-size:clamp(30px,8.4vw,44px)}.b h2{font-size:clamp(26px,7vw,36px)}.c h2{font-size:clamp(24px,6.6vw,32px)}
+  .blk p.par{font-size:15px;max-width:none}
+  .eb{font-size:10.5px;margin-bottom:14px}
+  .pw{font-size:11px}.pd{font-size:11px;padding:0 16px}
+  #dash{grid-template-columns:1fr;width:calc(100vw - 32px);margin-left:calc(-50vw + 16px)}
+  .side,.chips{display:none}
+  .kpis,.tiles{grid-template-columns:1fr 1fr}
+  .row{grid-template-columns:1fr}.news{display:none}
+  .main{padding:16px;gap:12px}
+  .kpi b{font-size:22px}.kpi span{font-size:11px}
+}
+</style>
+</head>
+<body>
+<div id="track"></div>
+<div id="stage">
+  <canvas id="cv" aria-label="Thousands of glowing gold fibres fan, form a wall, twist into an hourglass, fly past as a tube and open into an iris"></canvas>
+  <header class="nav">
+    <a class="logo" href="#"><svg viewBox="0 0 30 24"><defs><linearGradient id="lg" x1="0" x2="1"><stop offset="0" stop-color="#f4d898"/><stop offset="1" stop-color="#c8913f"/></linearGradient></defs><path d="M4 22L10 2h5L9 22z M12 22L18 2h5l-6 20z M20 22l6-20h4l-6 20z" fill="url(#lg)"/></svg>Ambrel Grid</a>
+    <nav class="links"><a href="#">Product</a><a href="#">Features +</a><a href="#">Solutions</a><a href="#">Pricing</a></nav>
+    <a class="gs" href="#">GET STARTED</a>
+  </header>
+  <div class="blk a" id="A">
+    <div class="eb"><i></i><span data-scr="GRID INTELLIGENCE"></span></div>
+    <h1><span data-scr="Next-Generation"></span><br><span data-scr="Energy Networks"></span></h1>
+    <p class="par" id="Ap">A resilient platform for storage, routing and load balancing in real time. Plan, monitor and scale clean power without limits.</p>
+    <div class="btns"><a class="pw" id="Ag" href="#"><b>+</b>GET STARTED</a><a class="pd" id="Ad" href="#">REQUEST DEMO</a></div>
+  </div>
+  <div class="blk b" id="Bk">
+    <div class="eb"><i></i><span data-scr="ABOUT THE PLATFORM"></span></div>
+    <h2><span data-scr="One Platform."></span><br><span data-scr="Endless Energy Possibilities."></span></h2>
+    <p class="par" id="Bp">We unify generation, storage and demand into a single solution — so you can focus on growth, not maintaining the grid.</p>
+  </div>
+  <div class="blk c" id="Ck">
+    <div class="eb" style="justify-content:center"><i></i><span data-scr="THE SOLUTION"></span></div>
+    <h2><span data-scr="The Future of Clean Power"></span><br><span data-scr="Starts Here"></span></h2>
+  </div>
+  <div id="dash" class="hide">
+    <aside class="side"><div class="lg"><svg viewBox="0 0 30 24" width="22" height="18"><path d="M4 22L10 2h5L9 22z M12 22L18 2h5l-6 20z M20 22l6-20h4l-6 20z" fill="url(#lg)"/></svg>Ambrel Grid</div><a class="on">Dashboard</a><a>Generation</a><a>Storage</a><a>Transmission</a><a>Settings</a></aside>
+    <div class="main">
+      <div class="top"><h3>Grid overview</h3><div class="chips"><span class="chip g">97%</span><span class="chip">Operations</span></div></div>
+      <div class="kpis"><div class="kpi"><span>Total Output</span><b>19,270<small>MWh</small></b></div><div class="kpi"><span>Stored</span><b>284<small>MWh</small></b></div><div class="kpi"><span>Peak Load</span><b>1,140<small>MW</small></b></div><div class="kpi"><span>Credits</span><b>12.45K</b></div></div>
+      <div class="bar"><span>Upcoming Payout <b>$5,343.00</b></span><a href="#">Request Payment →</a></div>
+      <div class="row">
+        <div class="cardx"><h4>Output <em>Apr 12 – 17</em></h4><div class="bars"><i style="height:86%" data-l="Apr 12"></i><i style="height:58%" data-l="Apr 13"></i><i style="height:36%" data-l="Apr 14"></i><i style="height:24%" data-l="Apr 15"></i><i style="height:14%" data-l="Apr 17"></i></div></div>
+        <div class="cardx news"><h4>Latest News</h4><p>New 40 MWh battery hub connected to the eastern grid<small>Storage · 2 h ago</small></p><p>Solar park output beat forecast by 6% this week<small>Generation · 1 d ago</small></p></div>
+      </div>
+      <div class="tiles"><div class="tile"><i>✺</i><div><span>Wind Park</span><b>12.5 MW</b></div></div><div class="tile"><i>☀</i><div><span>Solar Park</span><b>24.0 MW</b></div></div><div class="tile"><i>≋</i><div><span>Hydro Unit</span><b>18.0 MW</b></div></div><div class="tile"><i>▮</i><div><span>Battery Hub</span><b>40.0 MWh</b></div></div></div>
+    </div>
+    <span class="sample">Sample data</span>
+  </div>
+</div>
+<script>
+(()=>{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const clamp=(v,a=0,b=1)=>Math.min(b,Math.max(a,v)),lerp=(a,b,t)=>a+(b-a)*t,seg=(v,a,b)=>clamp((v-a)/(b-a));
+const sm=t=>t*t*(3-2*t),eo=t=>1-Math.pow(1-t,3),eio=t=>t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2;
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+// smooth keyframe track (eased between keys, flat at the ends)
+const tr=(t,k)=>{if(t<=k[0][0])return k[0][1];for(let i=1;i<k.length;i++)if(t<=k[i][0]){const a=k[i-1],b=k[i];return lerp(a[1],b[1],sm((t-a[0])/(b[0]-a[0])))}return k[k.length-1][1]};
+const lin=(v,k)=>{if(v<=k[0][0])return k[0][1];for(let i=1;i<k.length;i++)if(v<=k[i][0]){const a=k[i-1],b=k[i];return lerp(a[1],b[1],(v-a[0])/(b[0]-a[0]))}return k[k.length-1][1]};
+const cv=$('#cv'),c=cv.getContext('2d');let W,H,dpr,port,u,M;
+const bloom=document.createElement('canvas'),bc=bloom.getContext('2d');const canFilter='filter' in bc;
+let sd=3;const R=()=>(sd=(sd*16807)%2147483647)/2147483647;
+// strand seeds
+const hero=[...Array(240)].map(()=>{const r=R();const band=r<.55?Math.round(R()*6)/6:R();const side=R()<.5?-1:1;return{th:side*Math.pow(band,.8),w:.55+.9*R(),b:.6+.8*R(),len:.75+.25*R(),ph:R()*6.28,sp:.6+.8*R(),fq:1.6+2*R(),am:.06+.14*R(),ragged:(R()-.5)*.035,curl:R(),az:(R()-.5)*1.4}});
+const brush=[...Array(260)].map(()=>({th:(R()<.5?-1:1)*Math.pow(R(),.7),w:.5+.9*R(),b:.6+.8*R(),len:.7+.3*R(),ph:R()*6.28,sp:.6+.8*R(),fq:1.6+2*R(),am:.04+.1*R(),ragged:(R()-.5)*.03}));
+const beam=[...Array(220)].map((_,i)=>({ph:R()*6.283,snap:Math.round(R()*72)/72*6.283,b:.6+.8*R(),w:.5+R()*.8}));
+const iris=[...Array(520)].map(()=>({a:R()*6.283,k:.86+.24*R(),b:.6+.8*R()}));
+const bok=[...Array(26)].map(()=>({x:R(),y:R(),s:10+R()*R()*150,sp:.2+R()*.6,ph:R()*6.28}));
+const beadSprite=(()=>{const s=document.createElement('canvas');s.width=s.height=64;const g=s.getContext('2d');const r=g.createRadialGradient(32,32,0,32,32,32);r.addColorStop(0,'rgba(255,246,225,1)');r.addColorStop(.2,'rgba(247,220,160,.75)');r.addColorStop(.6,'rgba(231,189,100,.18)');r.addColorStop(1,'rgba(231,189,100,0)');g.fillStyle=r;g.fillRect(0,0,64,64);return s})();
+// tube path (normalised), traced as a loop
+const TUBE=[[-.15,.92],[.05,.8],[.2,.66],[.32,.5],[.36,.32],[.3,.18],[.18,.16],[.12,.3],[.2,.48],[.38,.58],[.56,.56],[.7,.44],[.8,.3],[.95,.24],[1.1,.28],[1.25,.36]];
+function catmull(p,t){const n=p.length-1;const f=t*n;const i=Math.min(n-1,Math.floor(f)),x=f-i;const p0=p[Math.max(0,i-1)],p1=p[i],p2=p[i+1],p3=p[Math.min(n,i+2)];const q=(a,b,c2,d)=>.5*((2*b)+(-a+c2)*x+(2*a-5*b+4*c2-d)*x*x+(-a+3*b-3*c2+d)*x*x*x);return[q(p0[0],p1[0],p2[0],p3[0]),q(p0[1],p1[1],p2[1],p3[1])]}
+
+function resize(){W=innerWidth;H=innerHeight;dpr=Math.min(1.6,devicePixelRatio||1);port=W<=820||W/H<1;u=port?W/430:Math.min(W/1440,H/900);M=Math.min(W,H);
+  document.documentElement.style.setProperty('--u',(port?Math.min(1,W/430):u)+'px');cv.width=W*dpr;cv.height=H*dpr;bloom.width=Math.ceil(W*dpr/4);bloom.height=Math.ceil(H*dpr/4);
+  $('#track').style.height=(18*.22*H+H)+'px';
+  if(!port){const A=$('#A');A.style.left=71*u+'px';A.style.top=(H/2-185*u)+'px';const B=$('#Bk');B.style.left=71*u+'px';B.style.top=(H/2+66*u-120*u)+'px';const C=$('#Ck');C.style.top=(H/2+168*u)+'px'}
+}
+// ---------- strand drawing ----------
+const gold=(a,mix)=>{const r=lerp(231,247,mix),g=lerp(189,230,mix),b=lerp(100,196,mix);return`rgba(${r|0},${g|0},${b|0},${a})`};
+const deep=a=>`rgba(165,110,54,${a})`;
+function fanStrand(o,s,P,time,steps){ // returns points
+  const pts=[];let x=P.ox,y=P.oy,h=Math.PI;const L=P.len*o.len*P.reveal,ds=L/steps;
+  for(let i=0;i<=steps;i++){const sArc=i*ds;pts.push([x,y]);
+    const bend=1-Math.exp(-sArc/(P.s0));const wv=o.am*P.amp*Math.sin(sArc*o.fq*6/P.len+o.ph-time*o.sp*1.4)*clamp(sArc/(.35*P.len));
+    h=Math.PI+o.th*P.spread*.5*bend+wv-P.droop*sArc*(o.th<0?1.4:.6)+(o.curl||0)*P.curl*o.th*sArc;
+    h=Math.max(h,Math.PI/2);x+=Math.cos(h)*ds;y+=Math.sin(h)*ds}
+  return pts}
+function strokePts(pts,col,lw){c.strokeStyle=col;c.lineWidth=lw;c.beginPath();for(const p of pts)c.lineTo(p[0],p[1]);c.stroke()}
+function drawFan(set,P,time,wallX,dimLeft,beadsOn){
+  const steps=34;const beads=[];
+  for(let k=0;k<set.length*P.density;k++){const o=set[k];const pts=fanStrand(o,0,P,time,steps);
+    const a=P.alpha*o.b*.42;const lw=Math.max(.6,o.w*P.width);
+    if(wallX!=null){const wx=wallX+o.ragged*W;let cut=pts.findIndex(p=>p[0]<wx);if(cut<0)cut=pts.length;
+      strokePts(pts.slice(0,cut+1),gold(a,.2),lw);if(dimLeft<1&&cut<pts.length)strokePts(pts.slice(cut),gold(a*dimLeft,0),lw*.9);
+      if(beadsOn>0&&cut<pts.length&&k%2===0)beads.push([pts[cut][0],pts[cut][1],o.b])}
+    else{strokePts(pts,gold(a,.25),lw)}
+    // hot core near the origin
+    strokePts(pts.slice(0,8),gold(a*.9,.9),lw*.5)}
+  if(beadsOn>0)for(const b of beads){const s=(3+b[2]*b[2]*6)*(1+P.dolly*1.6)*(port?.35:1);c.globalAlpha=beadsOn*clamp(b[2])*(port?.55:1);c.drawImage(beadSprite,b[0]-s,b[1]-s,s*2,s*2)}
+  c.globalAlpha=1}
+// ---------- main render ----------
+function render(tau,time){
+  c.setTransform(1,0,0,1,0,0);c.globalCompositeOperation='source-over';c.fillStyle='#0e0904';c.fillRect(0,0,cv.width,cv.height);
+  c.setTransform(dpr,0,0,dpr,0,0);c.globalCompositeOperation='lighter';c.lineCap='round';
+  // bokeh
+  const bA=sm(seg(time,.9,1.8))*(1-sm(seg(tau,3.3,4.6)))*.42;
+  if(bA>0)for(const b of bok){const x=((b.x-time*.004*b.sp)%1+1)%1*W,y=(b.y+Math.sin(time*.3+b.ph)*.02)*H-(tau-3.2)*20;c.globalAlpha=bA*.5;const s=b.s*(M/900);c.drawImage(beadSprite,x-s,y-s,s*2,s*2)}
+  c.globalAlpha=1;
+  // camera dolly (push into the wall)
+  const dolly=tr(tau,[[3.2,0],[3.6,.12],[4.0,.55],[4.4,.75],[5.4,.8]]);
+  const wallN=tr(tau,[[3.2,.47],[3.6,.48],[4.6,.53],[7.0,.55]]);
+  const heroAlpha=(1-sm(seg(tau,9.2,11.6)))*lerp(1,.75,sm(seg(tau,7,8.4)));
+  if(heroAlpha>0){
+    c.save();const pivX=wallN*W,pivY=.5*H,zs=1+dolly*1.4;c.translate(pivX,pivY);c.scale(zs,zs);c.translate(-pivX,-pivY);c.translate(sm(seg(tau,9.2,11.6))*W*.3,0);
+    const intro=reduce?1:lin(time,[[.2,0],[.4,.26],[.6,.43],[1,.72],[1.5,.9],[2.1,1]]);
+    const P={ox:W*1.0,oy:(port?.36:.55)*H+tr(tau,[[3.2,0],[4.6,.25*H]]),len:(port?1.5:1)*2.1*W/2,s0:.25*W,spread:2.05*(port?.85:1)*lerp(1,.38,sm(seg(tau,7,8.4))),droop:.0004,amp:tr(tau,[[3.2,.012*10],[4.6,.23*10]])/2,curl:tr(tau,[[3.2,0],[4.6,.35]])*.004,
+      reveal:intro,density:(reduce?1:lin(time,[[.3,.3],[2,1]]))*lerp(1,.3,sm(seg(tau,7,8.4))),alpha:heroAlpha,width:1.1,dolly};
+    const settle=reduce?1:sm(seg(time,1.9,3));
+    drawFan(hero,P,time,wallN*W,lerp(1,.3,settle),sm(seg(tau,3.2,3.4))*(1-sm(seg(tau,7.2,8.2)))+settle*.35*(1-sm(seg(tau,3.2,3.4))));
+    c.restore()}
+  // the line and the node brush
+  const lineK=seg(tau,4.15,4.6);
+  const nodeX=lerp(.6,1.08,sm(seg(tau,7,9.8)))*W,nodeY=lerp(.5,.18,sm(seg(tau,7,9.8)))*H;
+  if(lineK>0&&tau<12.5){const nA=1-sm(seg(tau,11,12.4));
+    c.strokeStyle=gold(.9*nA,.9);c.lineWidth=1.6;c.beginPath();c.moveTo(W,nodeY);c.lineTo(lerp(W,nodeX,eo(lineK)),nodeY);c.stroke();
+    const ns=40*(M/900)*sm(lineK);c.globalAlpha=nA;c.drawImage(beadSprite,nodeX-ns,nodeY-ns,ns*2,ns*2);c.globalAlpha=1;
+    const rev=tr(tau,[[4.6,0],[4.7,.2],[4.85,.38],[5.0,.52],[5.2,.68],[5.5,.86],[5.9,1]]);
+    if(rev>0){const P={ox:nodeX,oy:nodeY,len:1.3*W/2*(port?1.5:1),s0:.06*W,spread:tr(tau,[[6,1.1],[8,1.8],[9.8,2.2]]),droop:tr(tau,[[6,2.2],[7.0,2.0],[7.6,.9],[8.2,.2],[9.2,.1]])*(port?.00012:.00045),amp:.8,curl:0,reveal:rev,density:1,alpha:nA,width:tr(tau,[[7,1.6],[8.2,1.1]]),dolly:0};
+      const w2=tau>8.5?tr(tau,[[8.5,.38],[9.05,.49],[9.25,.52],[9.8,.58],[10.5,.62],[11.5,.7]])*W:null;
+      drawFan(brush,P,time,w2,.15,sm(seg(tau,8.55,9))*(1-sm(seg(tau,10.4,11.2))))}}
+  // beam -> horn -> hourglass -> tube
+  if(tau>9&&tau<18.7){
+    const cx0=W*.5,cy0=H*(port?.34:.40),S=M*(port?.62:.75)*.58;
+    const rev=tr(tau,[[9,0],[9.3,.2],[9.6,.45],[10,.8],[10.4,1]]);
+    const roll=tau<12?tr(tau,[[9,0],[12,-.35]]):tr(tau,[[12,-.35],[12.4,-.52],[12.8,-.7],[13.1,-1.15],[13.4,-1.8],[13.7,-2.62],[14,-3.1],[14.5,-Math.PI]]);
+    const hg=sm(seg(tau,13.2,14.4));               // horn -> hourglass
+    const ringR=tr(tau,[[12.8,.62],[13.6,1.0],[14.5,1.35],[15.7,1.35],[16.4,.03]]);
+    const twist=tr(tau,[[13.4,.6],[14.5,2.75]]);
+    const tube=sm(seg(tau,16,16.6));
+    const fade=1-sm(seg(tau,18.2,18.6));
+    const anchor=tr(tau,[[9,.52],[9.6,.58],[10.4,.62],[11.2,.66],[12.4,.5]])*W;
+    const NS=tau>15.9?44:26;const pts=new Array(NS);
+    for(let j=0;j<beam.length;j++){const o=beam[j];const n=NS;
+      for(let i=0;i<n;i++){const t=i/(n-1);
+        // horn
+        const prof=t<.5?lerp(.04,.4,t/.5):lerp(.4,.09,(t-.5)/.5);
+        const hx=anchor-t*rev*W*.55,ha=o.ph+roll+t*.8;const hy=cy0+Math.cos(ha)*prof*S*.5,hz=Math.sin(ha);
+        // hourglass (axis tilted by roll)
+        const phi=lerp(o.ph,o.snap,hg);const X=lerp(-1,1,t)*S*.55;const ang=phi+twist*t;const Y=Math.cos(ang)*ringR*S*.32,Z=Math.sin(ang);
+        const ca=Math.cos(roll*.35),sa=Math.sin(roll*.35);const gx=cx0+X*ca-Y*sa,gy=cy0+X*sa+Y*ca;
+        // tube along the loop
+        let tx=gx,ty=gy;if(tube>0){const tt=clamp(t*.98+.01);const p=catmull(TUBE,tt),p2=catmull(TUBE,clamp(tt+.01));const nx=-(p2[1]-p[1]),ny=p2[0]-p[0],nl=Math.hypot(nx,ny)||1;
+          const sc=tr(tau,[[16,.7],[16.6,.82],[17,.98],[17.4,1.08],[17.8,1.22],[18.2,1.5],[18.4,1.9]]);const rad=.045*M*Math.cos(o.ph);
+          tx=W*(.5+(p[0]-.5)*sc)+nx/nl*rad-tr(tau,[[16,0],[18.4,.08]])*W;ty=H*(.5+(p[1]-.5)*sc)+ny/nl*rad+tr(tau,[[16,0],[18.4,.1]])*H}
+        let x=lerp(hx,gx,hg),y=lerp(hy,gy,hg);x=lerp(x,tx,tube);y=lerp(y,ty,tube);pts[i]=[x,y,lerp(hz,Z,hg)]}
+      const depth=(pts[n>>1][2]+1)/2;const rim=tube>0?Math.pow(Math.abs(Math.cos(o.ph)),2):0;
+      const br=lerp(.45+.55*depth,lerp(1.5,.12,rim),tube)*o.b*fade;const focusBlur=sm(seg(tau,13.1,13.35))*(1-sm(seg(tau,13.5,13.9)));
+      strokePts(pts,gold(.32*br*(1-focusBlur*.5),.35*depth),Math.max(.6,o.w*(1.1+focusBlur*2.5)))}}
+  // iris
+  if(tau>18.5){const ia=sm(seg(tau,18.55,18.8));const rin=tr(tau,[[18.6,.03],[18.8,.04],[19.2,.09],[19.6,.16],[20.2,.32]])*M*(port?.75:1),rout=tr(tau,[[18.6,.05],[18.8,.09],[19.2,.19],[19.6,.45],[20.2,.95]])*M*(port?.75:1);
+    const tilt=tr(tau,[[18.6,.8],[20.2,.5]]),cy=tr(tau,[[18.6,.5],[20.2,.4]])*H*(port?.8:1),cx=W/2;const sq=Math.cos(tilt);
+    for(const f of iris){const ca=Math.cos(f.a),sa=Math.sin(f.a)*sq;const r1=rin,r2=rout*f.k;
+      c.strokeStyle=gold(.5*ia*f.b,.95);c.lineWidth=1;c.beginPath();c.moveTo(cx+ca*r1,cy+sa*r1);c.lineTo(cx+ca*(r1+(r2-r1)*.35),cy+sa*(r1+(r2-r1)*.35));c.stroke();
+      c.strokeStyle=deep(.45*ia*f.b);c.beginPath();c.moveTo(cx+ca*(r1+(r2-r1)*.35),cy+sa*(r1+(r2-r1)*.35));c.lineTo(cx+ca*r2,cy+sa*r2);c.stroke()}
+    const hs=rin*2.2;c.globalAlpha=ia;c.drawImage(beadSprite,cx-hs,cy-hs*sq,hs*2,hs*2*sq);c.globalAlpha=1}
+  // bloom
+  c.globalCompositeOperation='source-over';
+  if(canFilter&&!port){bc.globalCompositeOperation='copy';bc.filter='blur(3px)';bc.drawImage(cv,0,0,bloom.width,bloom.height);bc.filter='none';
+    c.setTransform(1,0,0,1,0,0);c.globalCompositeOperation='lighter';c.globalAlpha=.55;c.drawImage(bloom,0,0,cv.width,cv.height);c.globalAlpha=1;c.globalCompositeOperation='source-over'}
+}
+// ---------- text scramble ----------
+const GL='ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789';
+function scr(el,k){const t=el.dataset.scr;const n=Math.floor(k*t.length);if(el._k===n&&k>0&&k<1)return;el._k=n;
+  if(k>=1){el.textContent=t;return}if(k<=0){el.textContent='';return}
+  let out='';for(let i=0;i<t.length;i++){if(i<n)out+=t[i];else if(t[i]===' ')out+=' ';else out+=`<span style="opacity:.45">${GL[(Math.random()*GL.length)|0]}</span>`}el.innerHTML=out}
+function scrBlock(el,start,now){const sp=[...el.querySelectorAll('[data-scr]')];sp.forEach((s,i)=>{const dur=s.dataset.scr.length*.028;const st=start+(i>1?.27:0)+(i===2?0:0);scr(s,reduce?(now>=start?1:0):clamp((now-st)/dur))})}
+function vis(el,o,y){el.style.opacity=o;el.style.visibility=o<=.001?'hidden':'visible';el.style.transform=`translateY(${y}px)`}
+// ---------- loop ----------
+let sSm=0,last=performance.now(),t0=performance.now();
+const A=$('#A'),B=$('#Bk'),C=$('#Ck'),D=$('#dash');
+function frame(now){const dt=now-last;last=now;const time=(now-t0)/1000;
+  const target=scrollY/(.22*H);sSm=reduce?target:target+(sSm-target)*Math.exp(-dt/150);
+  const tau=lin(clamp(sSm,0,18),[[0,3.2],[2.5,5.7],[3,7],[10.5,14.5],[11.1,15.7],[18,22.6]]);
+  render(tau,time);
+  // hero (intro by time, out by scroll)
+  scrBlock(A,.13,time);const ao=1-sm(seg(tau,3.6,3.95));vis(A,ao,-eio(seg(tau,3.6,3.95))*.75*H);
+  $('#Ap').style.opacity=reduce?1:sm(seg(time,.97,1.3));$('#Ag').style.clipPath=`inset(0 ${100-100*eo(reduce?1:seg(time,.83,1.13))}% 0 0 round 999px)`;$('#Ad').style.opacity=reduce?1:sm(seg(time,1.17,1.3));
+  // section B
+  const bIn=tau>=4.8?1:0;scrBlock(B,4.8,tau);$('#Bp').style.opacity=sm(seg(tau,4.8,5.15));
+  vis(B,(tau>=4.75?1:0)*(1-sm(seg(tau,7,7.9))),-eio(seg(tau,7,7.9))*.3*H);
+  // section C
+  scrBlock(C,14,tau);vis(C,(tau>=13.95?1:0)*(1-sm(seg(tau,15.75,16.45))),-eio(seg(tau,15.75,16.45))*.3*H);
+  // dashboard
+  const dk=tr(tau,[[19.3,0],[20.2,.45],[21.4,.85],[22.6,1]]);const dop=sm(seg(tau,19.3,20));
+  const restTop=port?Math.max(80,H-D.offsetHeight-24):Math.max(100*u,H-D.offsetHeight-40*u);
+  D.style.top=restTop+'px';D.style.opacity=dop;D.classList.toggle('hide',dop<=.001);
+  D.style.transform=`translateY(${(1-dk)*.62*H}px) perspective(${1400*u}px) rotateX(${(1-dk)*48}deg)`;
+  requestAnimationFrame(frame)}
+addEventListener('resize',resize);resize();requestAnimationFrame(frame);
+})();
+</script>
+</body>
+</html>

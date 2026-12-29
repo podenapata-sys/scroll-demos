@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>KV · Freight services</title>
+<meta name="claude:search" content="KV, a concept freight and logistics group landing page where scrolling plays a realistic film of a reach-stacker loading a container onto a truck. Clean white page with a black band, huge grey OUR SERVICES letters sliding behind the truck and five service cards sweeping in from blue to white. Scroll-driven logistics website demo.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400..600&family=JetBrains+Mono&display=swap" rel="stylesheet">
+<style>
+:root{--w:#f9f9fb;--ink:#111;--cob:#2f63ff;--gl:#e9e9e9;--u:1px;--edge-px:60vh;--ph:0}
+*{box-sizing:border-box;margin:0;padding:0}
+html{background:var(--w);color:var(--ink)}
+body{font-family:Archivo,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+a{color:inherit;text-decoration:none}
+.track{position:relative;background:var(--w)}
+.nav{position:absolute;left:0;right:0;top:0;z-index:10;display:flex;align-items:center;padding:calc(34*var(--u)) calc(44*var(--u))}
+.kv{font-weight:600;font-size:calc(30*var(--u));letter-spacing:-.06em}
+.nr{margin-left:auto;display:flex;align-items:center;gap:calc(34*var(--u));font-weight:500;font-size:calc(10*var(--u));text-transform:uppercase;letter-spacing:.1em}
+.nr .pill{border:1px solid var(--ink);border-radius:999px;padding:calc(10*var(--u)) calc(18*var(--u))}
+.nr a:focus-visible{outline:2px solid var(--cob);outline-offset:3px}
+.scene{position:sticky;top:0;height:100vh;height:100lvh;overflow:hidden;background:linear-gradient(var(--w) var(--edge-px),var(--ink) var(--edge-px))}
+#v,#poster{position:absolute;left:0;top:0;transform-origin:0 0;display:block}
+#poster{z-index:1}#v{z-index:0}
+.giant{position:absolute;left:0;top:calc(var(--edge-px) - 330*var(--u)*.8);font:400 calc(330*var(--u))/.8 Anton,sans-serif;color:var(--gl);white-space:nowrap;mix-blend-mode:darken;z-index:2;will-change:transform;pointer-events:none}
+.speed{position:absolute;left:calc(26*var(--u));top:calc(52*var(--u));font:400 calc(10.5*var(--u))/1 'JetBrains Mono',monospace;letter-spacing:.06em;opacity:var(--ph);transition:opacity .4s;z-index:3}
+.band{position:absolute;left:0;right:0;top:var(--edge-px);bottom:0;z-index:3;color:#fff;overflow:hidden}
+.strip{position:absolute;left:0;top:calc(76*var(--u));display:flex;gap:calc(120*var(--u));will-change:transform;align-items:flex-start}
+.lead{display:flex;gap:calc(64*var(--u));flex:none}
+.lead h2{font:400 calc(64*var(--u))/.98 Anton,sans-serif;white-space:nowrap}
+.lead h2 span{color:var(--cob)}
+.lead .ps{width:calc(250*var(--u));font-size:calc(12*var(--u));line-height:1.55;color:rgba(255,255,255,.62);display:flex;flex-direction:column;gap:calc(12*var(--u))}
+.cards{display:flex;flex:none}
+.card{width:calc(270*var(--u));padding:0 calc(30*var(--u));border-left:1px solid rgba(255,255,255,.12);flex:none}
+.card:first-child{border-left:0}
+.card svg{width:calc(38*var(--u));height:calc(38*var(--u));stroke:#fff;fill:none;stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round}
+.card h3{font:400 calc(26*var(--u))/1.05 Anton,sans-serif;margin:calc(20*var(--u)) 0 calc(12*var(--u))}
+.card p{font-size:calc(12.4*var(--u));line-height:1.55}
+.card h3,.card p{background:linear-gradient(90deg,#fff calc(var(--s) - 34%),var(--cob) calc(var(--s) - 6%),transparent calc(var(--s) + 26%));-webkit-background-clip:text;background-clip:text;color:transparent}
+.opill{position:absolute;left:50%;bottom:calc(36*var(--u));bottom:calc(36*var(--u) + 100lvh - 100svh);transform:translate(-50%,calc((1 - var(--ph))*24px));opacity:var(--ph);transition:opacity .5s,transform .5s;border:1px solid rgba(255,255,255,.6);border-radius:999px;padding:calc(10*var(--u)) calc(20*var(--u));font-weight:500;font-size:calc(10*var(--u));text-transform:uppercase;letter-spacing:.1em;white-space:nowrap}
+.foot{background:var(--ink);color:rgba(255,255,255,.62);padding:48px 6vw;font-size:13px;line-height:1.6;display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
+.foot b{color:#fff;font-weight:600}
+@media (max-width:767px),(max-aspect-ratio:1/1){
+  .nav{padding:20px 22px}.kv{font-size:calc(30*var(--u))}.nr .follow{display:none}.nr{font-size:max(10px,calc(10*var(--u)))}
+  .giant{font-size:calc(180*var(--u));top:calc(var(--edge-px) - 180*var(--u)*.8)}
+  .speed{left:20px;top:22px;font-size:11px}
+  .strip{top:calc(44*var(--u));gap:calc(56*var(--u));padding-left:22px}
+  .lead{flex-direction:column;gap:calc(20*var(--u))}
+  .lead h2{font-size:calc(46*var(--u))}
+  .lead .ps{width:calc(300*var(--u));font-size:calc(13*var(--u))}
+  .card{width:calc(250*var(--u))}.card h3{font-size:calc(26*var(--u))}.card p{font-size:calc(13*var(--u))}
+}
+</style>
+</head>
+<body>
+<div class="track" id="track">
+  <header class="nav"><a class="kv" href="#">KV</a><nav class="nr"><a href="#">→ Menu</a><a class="follow" href="#">Follow</a><a class="pill" href="#">Work with us</a></nav></header>
+  <div class="scene" id="scene">
+    <canvas id="v" role="img" aria-label="A reach-stacker loads a navy container onto a truck"></canvas>
+    <img id="poster" src="assets/still-1.jpg" alt="">
+    <div class="giant" id="giant">OUR SERVICES</div>
+    <div class="speed" id="speed">00 KM/H</div>
+    <div class="band">
+      <div class="strip" id="strip">
+        <div class="lead"><h2>EVERYTHING YOUR<br>FREIGHT NEEDS.<br><span>UNDER ONE GROUP.</span></h2>
+          <div class="ps"><p>From air to sea, from customs clearance to the last mile, we bring decades of practice to every freight discipline.</p><p>One integrated network means one partner, one point of contact and full visibility from origin to destination.</p></div></div>
+        <div class="cards">
+          <div class="card"><svg viewBox="0 0 38 38"><path d="M4 22l13-3 7-12c1-2 4-2 4 0l-3 11 9-1-2 4-9 2-6 9h-4l2-8-10 1z"/></svg><h3>AIR<br>FREIGHT</h3><p>Express, priority and deferred options across global lanes, booked and tracked end to end.</p></div>
+          <div class="card"><svg viewBox="0 0 38 38"><path d="M5 22h28l-4 8H9z"/><path d="M10 22v-7h18v7M15 15V9h8v6"/><path d="M3 33c3 0 3-2 6-2s3 2 6 2 3-2 6-2 3 2 6 2 3-2 6-2"/></svg><h3>OCEAN<br>FREIGHT</h3><p>FCL and LCL sailings on every major trade lane, with carrier choice based on cost and transit time.</p></div>
+          <div class="card"><svg viewBox="0 0 38 38"><path d="M9 4h14l6 6v24H9z"/><path d="M23 4v6h6M14 21l4 4 7-8"/></svg><h3>CUSTOMS<br>BROKERAGE</h3><p>Licensed in-house brokers for classification, duties and inspections, so goods clear first time.</p></div>
+          <div class="card"><svg viewBox="0 0 38 38"><path d="M4 15L19 6l15 9v18H4z"/><path d="M10 33V20h18v13M10 25h18M10 29h18"/></svg><h3>WAREHOUSING<br>AND 3PL</h3><p>Bonded and general storage, pick and pack, and distribution that plugs straight into transport.</p></div>
+          <div class="card"><svg viewBox="0 0 38 38"><path d="M19 3v9"/><path d="M19 12c-3 0-4 2-4 4s2 3 4 3"/><path d="M8 24h22l-3 10H11z"/><path d="M19 19v5"/></svg><h3>PROJECT<br>CARGO</h3><p>Oversized and heavy-lift moves, engineered, permitted and escorted from factory to foundation.</p></div>
+        </div>
+      </div>
+      <div class="opill">Our services</div>
+    </div>
+  </div>
+</div>
+<footer class="foot"><span><b>KV</b> · a fictional freight group</span><span>Concept site by FutureStack Solutions</span></footer>
+<script type="module">
+import{createFilm,paint}from'../scrub.js';
+{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const clamp=(v,a=0,b=1)=>Math.min(b,Math.max(a,v));
+const v=$('#v'),poster=$('#poster'),scene=$('#scene'),strip=$('#strip'),giant=$('#giant'),root=document.documentElement;
+const EDGE_END=.607,A=2.4;const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;let W=0,H=0,u,narrow,B=3,cur=null,sw=0,gw=0,cards=[],ph=-1;
+const canvas=v,cx=canvas.getContext('2d',{alpha:false});
+const film=createFilm({clips:[`assets/clip-${innerWidth<=900?2:1}.mp4`]});let shown='';
+// H is the height of the stage, not of the window: it stays the same when a phone's address bar slides away.
+function layout(){W=innerWidth;H=scene.clientHeight;narrow=W<768||W<=H;
+  u=narrow?Math.min(W/430,1.4):Math.min(W/1440,H/960);root.style.setProperty('--u',u+'px');
+  let sc,x,y,w,h;
+  if(!narrow){sc=Math.max(W/1920,H/1080);w=1920*sc;h=1080*sc;x=(W-w)/2;y=(H-h)/2}
+  else{w=1.55*W;h=w*9/16;x=W/2-.40*w;y=.36*H-EDGE_END*h}
+  for(const el of [v,poster]){el.style.width=w+'px';el.style.height=h+'px';el.style.transform=`translate(${x}px,${y}px)`}
+  root.style.setProperty('--edge-px',(y+EDGE_END*h)+'px');
+  sw=strip.scrollWidth;gw=giant.offsetWidth;const sl=strip.getBoundingClientRect().left;cards=$$('.card').map(el=>({el,x:el.getBoundingClientRect().left-sl,s:null}));
+  B=(sw+.45*W)/W*1.1;$('#track').style.height=(1+A+B)*H+'px'}
+const fit=()=>{if(innerWidth!==W||scene.clientHeight!==H)layout()};addEventListener('resize',fit);new ResizeObserver(fit).observe(scene);layout();document.fonts.ready.then(layout);
+let lastY=scrollY,lastT=performance.now(),spd=0;
+function loop(now){
+  const y=scrollY,dt=Math.max(1,now-lastT);spd+=((Math.abs(y-lastY)/dt*1000/32)-spd)*.08;lastY=y;lastT=now;
+  // One eased scroll value drives the film, the strip and the cards, so they always move together.
+  cur=cur===null||reduce?y:Math.abs(y-cur)<.2?y:cur+(y-cur)*(1-Math.exp(-Math.min(64,dt)/120));
+  const q=clamp(cur/(A*H)),fr=film.at(0,q);
+  if(fr&&fr.key!==shown){if(canvas.width!==fr.w||canvas.height!==fr.h){canvas.width=fr.w;canvas.height=fr.h}
+    paint(cx,fr,0,0,fr.w,fr.h);if(!shown)poster.style.visibility='hidden';shown=fr.key}
+  const p1=q>=.94?1:0;if(p1!==ph)root.style.setProperty('--ph',ph=p1);
+  const kmh=String(Math.min(99,Math.round(spd))).padStart(2,'0')+' KM/H';if($('#speed').textContent!==kmh)$('#speed').textContent=kmh;
+  const r=clamp((cur-A*H)/(B*H)),sx=W-r*(sw+.45*W);
+  strip.style.transform=`translate3d(${sx}px,0,0)`;giant.style.transform=`translate3d(${W-r*(gw+W)}px,0,0)`;
+  for(const cd of cards){const s=(clamp((.98-(sx+cd.x)/W)/.3,-.4,1.6)*100).toFixed(1);if(s!==cd.s)cd.el.style.setProperty('--s',(cd.s=s)+'%')}
+  requestAnimationFrame(loop)}
+requestAnimationFrame(loop);window.film=film;
+$$('a[href="#"]').forEach(a=>a.addEventListener('click',e=>e.preventDefault()));
+}
+</script>
+</body>
+</html>
